@@ -2,8 +2,10 @@ package org.example;
 
 public class Main {
     public static void main(String[] args){
-        System.out.println("Hello");
-        Calculator calculator = new Calculator(3, 2);
-        System.out.println(calculator.getSum());
+        IsAdult bob = new IsAdult();
+        bob.setName("Bob");
+        System.out.println(bob.getName());
+        bob.setAge(25);
+        System.out.println(bob.getAge());
     }
 }
